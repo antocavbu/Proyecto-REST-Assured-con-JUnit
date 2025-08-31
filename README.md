@@ -1,4 +1,4 @@
-# Entregable #3 — REST Assured + JUnit
+# REST Assured + JUnit
 - El header `x-api-key` se inyecta desde `BaseApiTest` usando `-DapiKey`. Default: `reqres-free-v1`.
 
 Proyecto Maven listo para correr pruebas de API sobre **Reqres** con **REST Assured + JUnit 5**.
